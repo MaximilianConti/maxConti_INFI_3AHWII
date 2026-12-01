@@ -6,6 +6,7 @@ Lehrer: **Prof. Georg Ernst Graf**
 
 ## Aufgabenübersicht
 
+- **2026-12-01:** [2026-12-01_blockchains/](./2026-12-01_blockchains/) — Blockchain als Datenbank (SA-01: Beispiele 1–3 mit Pfeilkette, Glossar-Begriffen, `ketteReparieren()` & 12 grüne Tests)
 - **2026-10-13:** [2026-10-13_allerlei/](./2026-10-13_allerlei/) — Drizzle ORM (Schema, 3 Queries mit `orderBy`/`limit`, `and`/`like`, `count`/`groupBy`, SQL-Vergleichstabelle & 12 grüne Tests)
 - **2026-10-06:** [2026-10-06_normalformen/](./2026-10-06_normalformen/) — Normalformen 1NF–3NF (Vorhersage, Zerlegung mit Abhängigkeitspfeilen, zwei eigene Tabellen `bestellposition` & `konto`, Prisma-7-Umsetzung mit 8 Queries & Tests, Demo-Nachweis)
 - **2026-09-29:** [2026-09-29_nodejs-prisma/](./2026-09-29_nodejs-prisma/) — Node.js + Prisma 7 (Vorhersage NULL-Semantik `COUNT(*)`, Setup, `Playlist` N:M Beziehung, Screenshot Konsolenausgabe, Reflexion)
